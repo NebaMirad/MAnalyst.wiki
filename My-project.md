@@ -1,0 +1,1 @@
+change_colum_typess_1<- change_colum_typess%>% mutate(salse_1=str_replace(sales,"[$]", ",")) change_colum_typess_1 change_colum_typess_2<-change_colum_typess_1 %>% mutate(sales_2= as.numeric( str_trim(str_remove_all(salse# _1, ",")))) change_colum_typess_2
